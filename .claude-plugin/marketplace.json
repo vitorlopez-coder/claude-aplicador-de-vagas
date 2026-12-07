@@ -1,0 +1,11 @@
+{
+  "name": "claude-aplicador-de-vagas",
+  "owner": { "name": "Comunidade Aplicador de Vagas" },
+  "plugins": [
+    {
+      "name": "aplicador-de-vagas",
+      "source": "./",
+      "description": "Candidata-se a vagas e busca concursos públicos com o seu currículo e preferências."
+    }
+  ]
+}

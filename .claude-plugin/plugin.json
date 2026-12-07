@@ -1,0 +1,6 @@
+{
+  "name": "aplicador-de-vagas",
+  "description": "Candidata-se a vagas (LinkedIn, Gupy, Catho, Indeed e outros) e busca concursos públicos usando o seu currículo e um mini formulário de preferências.",
+  "version": "0.1.0",
+  "license": "MIT"
+}

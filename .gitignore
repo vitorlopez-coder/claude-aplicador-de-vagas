@@ -1,0 +1,19 @@
+# Dados pessoais: NUNCA publicar
+perfil/*
+!perfil/perfil.exemplo.md
+!perfil/entrada/
+perfil/entrada/*
+!perfil/entrada/.gitkeep
+registro/*
+!registro/.gitkeep
+!registro/modelo-candidaturas.md
+
+# Arquivos de currículo em qualquer lugar
+*.pdf
+*.docx
+*.doc
+
+# Sistema
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
