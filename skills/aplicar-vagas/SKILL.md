@@ -5,6 +5,8 @@ description: Procura vagas compatíveis com o perfil da pessoa e preenche/envia 
 
 # Aplicar vagas
 
+> **Onde ficam os arquivos:** os dados da pessoa (`perfil/`, `registro/`) ficam na **pasta de trabalho atual**. Os arquivos de apoio desta skill (modelos, guias de sites em `skills/.../sites/`) ficam na pasta do **plugin/repositório** (`${CLAUDE_PLUGIN_ROOT}` quando instalado como plugin). Se um caminho como `skills/...` ou `perfil/perfil.exemplo.md` não existir na pasta atual, procure-o na pasta do plugin.
+
 Pré-requisito: `perfil/perfil.md` existe. Se não, rode `skills/configurar-perfil/SKILL.md` primeiro.
 
 ## 0. Antes de começar

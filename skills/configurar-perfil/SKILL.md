@@ -5,6 +5,8 @@ description: Primeira configuração (ou atualização) do perfil de quem quer s
 
 # Configurar perfil
 
+> **Onde ficam os arquivos:** os dados da pessoa (`perfil/`, `registro/`) ficam na **pasta de trabalho atual**. Os arquivos de apoio desta skill (modelos, guias de sites em `skills/.../sites/`) ficam na pasta do **plugin/repositório** (`${CLAUDE_PLUGIN_ROOT}` quando instalado como plugin). Se um caminho como `skills/...` ou `perfil/perfil.exemplo.md` não existir na pasta atual, procure-o na pasta do plugin.
+
 Objetivo: deixar tudo pronto para que as candidaturas sejam feitas **sem perguntar de novo**. Fale em português simples.
 
 ## Ordem obrigatória

@@ -5,6 +5,8 @@ description: Procura concursos públicos abertos compatíveis com a formação e
 
 # Buscar concursos públicos
 
+> **Onde ficam os arquivos:** os dados da pessoa (`perfil/`, `registro/`) ficam na **pasta de trabalho atual**. Os arquivos de apoio desta skill (modelos, guias de sites em `skills/.../sites/`) ficam na pasta do **plugin/repositório** (`${CLAUDE_PLUGIN_ROOT}` quando instalado como plugin). Se um caminho como `skills/...` ou `perfil/perfil.exemplo.md` não existir na pasta atual, procure-o na pasta do plugin.
+
 Não existe "candidatura automática" em concurso: a pessoa **se inscreve, paga a taxa e faz a prova**. O seu trabalho é **achar, filtrar e explicar** para ela decidir.
 
 ## 1. Entenda o alvo
