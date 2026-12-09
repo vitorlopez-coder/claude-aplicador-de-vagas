@@ -7,7 +7,7 @@ Os que têm guia próprio estão na coluna "Guia". O resto usa `outros-sites.md`
 | LinkedIn (`linkedin.com/jobs`) | Rede + candidatura simplificada | `linkedin.md` | Sim |
 | Gupy (`portal.gupy.io`) | Processos seletivos de empresas | `gupy.md` | Sim |
 | Catho (`catho.com.br`) | Portal de vagas | `catho.md` | Pouco |
-| Indeed (`br.indeed.com`) | Portal / agregador | `indeed.md` | Pouco |
+| Indeed (`br.indeed.com`) | Portal / agregador | `indeed.md` | Busca testada; envio guiado |
 | InfoJobs (`infojobs.com.br`) | Portal de vagas | `infojobs.md` | Pouco |
 | Vagas.com (`vagas.com.br`) | Portal de vagas | `vagas-com.md` | Pouco |
 | Glassdoor (`glassdoor.com.br`) | Vagas + avaliações de empresas | `glassdoor.md` | Pouco |
